@@ -114,6 +114,11 @@ must explicitly select `bearer` or `both`. See [configuration](docs/configuratio
 
 For a local/offline setup, run the model behind a local gateway (Ollama/vLLM) and point `openai_base_url` at it (see Configuration). Quality scales with the model, not with AIRecon.
 
+For a hosted endpoint, set `openai_base_url` and `openai_api_key` the same way. For example,
+[Morse](https://trymorse.ai/inference) serves uncensored open-weight models with tool calling
+(`openai_base_url: "https://inference.trymorse.ai/v1"`, `openai_model: "z-ai/glm-5.3-uncensored"`,
+key from https://console.trymorse.ai).
+
 ---
 
 ## Running Ollama on Google Colab (Limited Hardware)
